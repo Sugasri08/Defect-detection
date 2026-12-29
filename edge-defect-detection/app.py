@@ -10,11 +10,12 @@ st.set_page_config(
     layout="wide",
 )
 
-MODEL_OPTIONS = {
-    "FP32 ONNX — 9.31 MB (Default, 15.0 FPS CPU)": "models/best.onnx",
-    "INT8 ONNX — 2.65 MB (Compact, 7.5 FPS CPU)": "models/best_int8.onnx",
-}
+BASE_DIR = Path(__file__).resolve().parent
 
+MODEL_OPTIONS = {
+    "FP32 ONNX — 9.31 MB (Default, 15.0 FPS CPU)": str(BASE_DIR / "models" / "best.onnx"),
+    "INT8 ONNX — 2.65 MB (Compact, 7.5 FPS CPU)": str(BASE_DIR / "models" / "best_int8.onnx"),
+}
 
 @st.cache_resource
 def load_detector(model_path: str) -> PCBDefectDetector:
