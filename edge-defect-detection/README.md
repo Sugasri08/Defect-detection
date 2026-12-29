@@ -8,7 +8,7 @@
 
 An end-to-end computer vision pipeline that detects **6 types of printed circuit board (PCB) manufacturing defects** in real time on **standard CPU hardware**—decoupled completely from PyTorch and Ultralytics at inference time.
 
-🔗 **Live Demo:** `https://<your-app-url>.streamlit.app` *(replace after deploying to Streamlit Cloud)*
+**Live Demo:** [https://pcb-vision-edge.streamlit.app/](https://pcb-vision-edge.streamlit.app/)
 
 ---
 
